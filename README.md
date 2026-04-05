@@ -28,6 +28,14 @@ This service limits the number of requests a user can make within a specific tim
 
 ---
 
+## 🏗 Architecture Diagram
+
+This diagram shows how requests flow through the system:
+
+![Architecture](architecture.png)
+
+---
+
 ## ⚙️ Configuration
 
 Configured in `application.yaml`:
